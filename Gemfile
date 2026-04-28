@@ -25,3 +25,5 @@ group :development do
   gem 'spring'
   gem 'spring-watcher-listen'
 end
+
+gem "flipper-api", "~> 1.2"

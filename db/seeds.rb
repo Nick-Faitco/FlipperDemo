@@ -8,6 +8,7 @@ CATEGORIES = %w[basic basic basic beta beta internal]
 		id: id,
 		name: Faker::Name.name,
 		beverage: BEVERAGES[id % BEVERAGES.length],
-		category: CATEGORIES[id % CATEGORIES.length]
+		category: CATEGORIES[id % CATEGORIES.length],
+		email: Faker::Address
 	)
 end

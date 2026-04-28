@@ -28,5 +28,6 @@ Rails.application.routes.draw do
   #
   # More info on Flipper UI Security & Authorization:
   #   https://www.flippercloud.io/docs/ui#security
+  mount Flipper::Api.app(Flipper) => '/flipper/api'
   mount Flipper::UI.app(Flipper) => '/flipper'
 end

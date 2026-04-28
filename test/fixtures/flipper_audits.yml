@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  feature_key: MyString
+  gate_key: MyString
+  old_value: MyString
+  new_value: MyString
+  user_id: 1
+  audited_at: 2026-04-17 11:43:43
+
+two:
+  feature_key: MyString
+  gate_key: MyString
+  old_value: MyString
+  new_value: MyString
+  user_id: 1
+  audited_at: 2026-04-17 11:43:43
